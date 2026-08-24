@@ -4,12 +4,22 @@
 
 ![Status](https://img.shields.io/badge/status-living%20roadmap-2ea44f)
 ![Level](https://img.shields.io/badge/level-zero%20to%20advanced-blue)
-![Updated](https://img.shields.io/badge/updated-July%202026-7b2cbf)
-![Contributions](https://img.shields.io/badge/contributions-welcome-orange)
+![Updated](https://img.shields.io/badge/updated-August%202026-7b2cbf)
+[![Contributions](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
+[![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
 This repository is not a list of tools to memorize. It is a learning system built around fundamentals, hands-on labs, troubleshooting, automation, and evidence of skill.
 
 Technology will change. The core ideas—Linux, networking, delivery, automation, observability, security, reliability, and collaboration—will remain valuable.
+
+### What makes this roadmap practical
+
+- **Fundamentals before tools:** Linux, networking, Git, and application runtime knowledge come before Kubernetes and platform tooling.
+- **Proof before progression:** every stage has a build, practice task, or exit criterion instead of relying on passive course completion.
+- **Production thinking:** security, cost, observability, rollback, recovery, and failure testing are included throughout the path.
+- **One connected portfolio:** the project ladder turns isolated topics into systems that can be explained, operated, broken, and repaired.
+
+Use the roadmap as a sequence of capabilities, not as a checklist of logos.
 
 ## Table of Contents
 
@@ -42,6 +52,8 @@ Technology will change. The core ideas—Linux, networking, delivery, automation
 - [Common Mistakes](#common-mistakes)
 - [Official Learning Resources](#official-learning-resources)
 - [Roadmap Maintenance](#roadmap-maintenance)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## What DevOps Really Means
 
@@ -243,6 +255,7 @@ Do not study AWS, Azure, and Google Cloud equally at the beginning. Learn one cl
 - Capture and inspect traffic with `tcpdump` or Wireshark.
 - Diagnose failures with `ip`, `ss`, `ping`, `traceroute`, `dig`, `curl`, and `openssl`.
 - Configure Nginx as a reverse proxy with TLS.
+- Practice IPv4 subnetting and static routing with the companion [NetPractice repository](https://github.com/mohammadalhindi1/Net_Practice).
 
 ### Exit criteria
 
@@ -583,7 +596,7 @@ The common term is **DevSecOps**: security is built into planning, coding, deliv
 - Runbooks, playbooks, on-call readiness, toil, automation, and operational reviews.
 - Backup versus replication; disaster recovery plans and exercises.
 - Chaos experiments, load testing, capacity planning, and graceful degradation.
-- Four DevOps Research and Assessment (DORA) delivery metrics and appropriate use.
+- Current DORA software delivery performance metrics: change lead time, deployment frequency, failed deployment recovery time, change failure rate, and rework rate—and how to use them without turning metrics into targets.
 
 ### Build
 
@@ -675,7 +688,7 @@ Learn evaluation, hallucination risk, prompt injection, data privacy, cost, late
 
 ## Project Ladder
 
-Projects prove ability better than a collection of course certificates.
+Projects prove ability better than a collection of course certificates. Each project below is designed to produce evidence that can be reviewed by another engineer: source code, architecture, automation, validation, failure handling, and documentation.
 
 ### Project 1: Secure Linux server
 
@@ -735,7 +748,8 @@ The strongest capstone is not the one with the most tools. It is the one you can
 - expected failure modes and troubleshooting;
 - cleanup instructions;
 - screenshots only when they prove a result;
-- a short section explaining what you would improve for real production use.
+- a short section explaining what you would improve for real production use;
+- a clear license and contribution policy when the repository is intended for public reuse.
 
 Never commit passwords, private keys, access tokens, state files, personal data, or expensive resources without cleanup controls.
 
@@ -899,6 +913,16 @@ Suggested release format:
 
 - `v1.x`: resource, wording, or project improvements;
 - `v2.0`: a meaningful change to roadmap structure or recommended core stack.
+
+## Contributing
+
+Corrections, updated official resources, practical labs, and improvements to the learning sequence are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+Prefer changes that improve durable engineering capability over changes that only add another tool name.
+
+## License
+
+This roadmap is released under the [MIT License](LICENSE).
 
 ## Final Principle
 
